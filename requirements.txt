@@ -1,0 +1,12 @@
+streamlit
+docling
+docling-core[chunking]
+pymupdf4llm
+faiss-cpu
+langchain-core
+langchain-community
+langchain-google-genai
+easyocr
+langchain-groq
+openai
+langchain_xai
