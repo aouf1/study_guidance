@@ -58,22 +58,7 @@ The application combines PDF text extraction, selective vision-based page unders
 git clone <YOUR_REPOSITORY_URL>
 cd <YOUR_REPOSITORY_FOLDER>
 ```
-
-### 2. Create and activate a virtual environment
-
-**Windows:**
-```bash
-python -m venv .venv
-.venv\Scripts\activate
-```
-
-**macOS / Linux:**
-```bash
-python -m venv .venv
-source .venv/bin/activate
-```
-
-### 3. Install dependencies
+### 2. Isnstall dependencies
 
 If the repository contains a `requirements.txt` file:
 
@@ -83,7 +68,7 @@ pip install -r requirements.txt
 
 Otherwise, install the packages required by the project. The exact dependency list should match the imports in the source files.
 
-### 4. Configure the Gemini API key
+### 3. Configure the Gemini API key
 
 Create a `.env` file in the project root:
 
@@ -111,44 +96,5 @@ Replace `<APP_ENTRY_FILE>.py` with the actual Streamlit entry-point filename in 
 4. Select a document-generation mode to create a lecture summary or question-and-answer material.
 5. Review the generated response and its page references.
 
-## Configuration
 
-The application may expose configuration through environment variables and constants in the source code, including:
-- Gemini API key and model settings.
-- PDF processing and visual-page selection thresholds.
-- Chunk size and overlap.
-- Embedding and retrieval settings.
-- Cache location and versioning.
-- Parallel worker settings.
 
-Check the source-code configuration before changing these values.
-
-## Project Structure
-
-The exact filenames may vary by repository version. A typical layout is:
-
-```text
-AI-Study-Assistant/
-├── <app_entry_file>.py
-├── chatbot.py
-├── study.py
-├── requirements.txt
-├── .env.example
-├── .gitignore
-└── cache/                 # Generated locally; should not be committed
-```
-
-## Notes
-
-- A valid Gemini API key is required for Gemini-powered features.
-- Model availability, API quotas, and rate limits depend on the Google AI account and selected models.
-- The cache is intended to avoid repeating expensive processing. Follow the project's cache-versioning logic when changing processing or embedding settings.
-- Generated answers are AI-produced study support. Verify important information against the original lecture material.
-
-## Future Improvements
-
-Potential extensions include improved document parsing, additional model providers, richer study-material formats, and evaluation of answer quality and retrieval performance.
-
-## License
-
-Add a license if you intend to distribute or publish this project. Until a license is added, the repository does not explicitly grant reuse permissions.
